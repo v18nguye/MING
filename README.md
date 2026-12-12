@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/909726196.svg)](https://doi.org/10.5281/zenodo.25134407)
+
 MING: A Functional Approach to Learning Molecular Generative Models
 ---
 ### Abstract
